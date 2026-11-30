@@ -22,9 +22,9 @@
             pname = "miranda";
             version = "2.067";
 
-            src = pkgs.fetchurl {
+            src = pkgs.fetchzip {
               url = "https://codeberg.org/DATurner/miranda/archive/miranda-2.067.tar.gz";
-              sha256 = "sha256-8geE3+Y61gC9UoP79kN/blY+amJJn8wIG38ab/gQiF4=";
+              hash = "sha256-hb5Zfy7uJVTiIkXE5iO71Jhs5i663WwARqIukO/Av9I=";
             };
 
             nativeBuildInputs = [
